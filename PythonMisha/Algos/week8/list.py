@@ -22,6 +22,7 @@ class LinkedList():
     def insert(self, idx, value):
         pass
 
+
     def remove_patient(self, value):
         if not self.head:
             return

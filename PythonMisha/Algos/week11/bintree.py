@@ -27,14 +27,30 @@ class BinaryTree:
 
         while queue:
             bintree = queue.pop()
+            if bintree.left_child:
+                queue.append(bintree.left_child)
+            if bintree.right_child:
+                queue.append(bintree.right_child)
+
             if bintree.value == value:
                 return True
-            else:
-                if bintree.left_child:
-                    queue.append(bintree.left_child)
-                if bintree.right_child:
-                    queue.append(bintree.right_child)
         
+        return False
+
+    def mirror_layout(self):
+        queue = [self]
+
+        while queue:
+            bintree = queue.pop()
+            if bintree.left_child:
+                queue.append(bintree.left_child)
+            if bintree.right_child:
+                queue.append(bintree.right_child)
+
+            tmp = self.left_child
+            self.left_child = self.right_child
+            self.right_child = tmp
+
         return False
 
 root = BinaryTree(5)

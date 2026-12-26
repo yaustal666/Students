@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int totalMoney = 0;
+int c = 0;
 
 void printIntstruction() {
     printf("1 - положить\n");
